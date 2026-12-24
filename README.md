@@ -1,16 +1,24 @@
-<!--
-**hunterliu1003/hunterliu1003** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-![](https://github-readme-stats.vercel.app/api?username=hunterliu1003&show_icons=true&count_private=true&include_all_commits=true&title_color=8AFF80&text_color=F8F8F2&icon_color=708CA9&bg_color=22212C)
+<p align="center">
+  <samp>
+    full-stack tech lead · open source
+    <br><br>
+    <a href="https://hunterliu.tw">me</a> .
+    <a href="https://github.com/hunterliu1003/talks">talks</a> .
+    <a href="https://www.linkedin.com/in/hunterliu1003">linkedin</a> .
+    <a href="https://x.com/hunterliu1003">x</a>
+    <br><br>
+    creator of <a href="https://vue-final-modal.org">vue final modal</a>
+    <br>
+    admin of <a href="https://www.facebook.com/groups/vuejs.tw">vue.js taiwan</a>
+    <br><br>
+    vue · nuxt · typescript · laravel · ai
+    <br>
+    web · ios · android · infra
+    <br>
+    design systems · performance · developer tools
+    <br><br>
+    speaker at <a href="https://talks.hunterliu.tw/2026-10-17-tsdown-vue-final-modal/">v-conf</a> . <a href="https://2021.laravelconf.tw/agendas?modal=agenda.Wzld">laravel x vue conf</a> . <a href="https://slides.com/hunterliu1003/vue-final-modal">mopcon</a>
+    <br>
+    60 articles for the <a href="https://ithelp.ithome.com.tw/users/20107107/ironman/1614">ironman contest</a>
+  </samp>
+</p>
